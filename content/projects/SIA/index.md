@@ -4,7 +4,6 @@ description = "Private AI chat and web search on your own machine, set up and ru
 weight = 40
 lane = 1
 next = "Hardware detection"
-still = "0:04"
 demo_note = "Recorded in SIA's own test mode, where `docker` only prints what it would do."
 +++
 

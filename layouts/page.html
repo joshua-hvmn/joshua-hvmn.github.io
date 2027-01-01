@@ -16,7 +16,7 @@
 </article>
 {{ end }}
 {{ define "scripts" }}
-  {{- if .Resources.Get "demo.cast" }}{{ with resources.Get "js/demo.js" | minify | fingerprint }}
+  {{- if partial "cast.html" . }}{{ with resources.Get "js/demo.js" | minify | fingerprint }}
   <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" type="module"></script>
   {{- end }}{{ end }}
 {{ end }}

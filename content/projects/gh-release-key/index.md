@@ -3,7 +3,6 @@ title = "gh-release-key"
 description = "A GitHub CLI extension that gives each repository its own signing key, so one leak never means all of them."
 weight = 30
 lane = 6
-still = "0:25"
 demo_note = "From the recorded trial run on a real repository, cut down to the dry run and the run that worked, with typing sped up. [Every step, failures included, is in the repository](https://github.com/joshua-hvmn/gh-release-key/blob/main/docs/trial-run.md)."
 links = [{ name = "The notation, specified", url = "https://github.com/joshua-hvmn/gh-release-key/blob/main/docs/notation.md" }]
 +++

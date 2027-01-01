@@ -13,12 +13,16 @@ git push -q origin main main:next v1.3.2; git switch -q next
 $ git b status
 $ git b start release minor
 > y
+= Committed VERSION at v1.4.0
 $ echo "a fix" >>app.txt && git commit -qam "fix the release"
 $ git b pre
 > y
+*
 > y
+= Pushed prerelease 'v1.4.0-rc.1'
 $ git b status
 $ git b finish
 > y
 > y
 $ git log --oneline --graph --decorate -7
+= tag: v1.4.0, origin/next, origin/main

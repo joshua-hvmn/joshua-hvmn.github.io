@@ -29,6 +29,9 @@ cd "$SRC/peeksheet.nvim"
 $ nvim lua/peeksheet/search.lua
 @ 1
 .  h
+= Things I keep forgetting
+= Save the file
+*
 @ 2.5
 . jjjjjjjjjjjjjj
 @ 1.5
