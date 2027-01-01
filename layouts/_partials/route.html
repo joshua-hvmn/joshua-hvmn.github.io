@@ -1,0 +1,20 @@
+{{- /* A project's line: its first commit, its last releases (or its last commit), and what's next. From data/releases.json. */ -}}
+{{- $shown := 4 }}
+{{- with index hugo.Data.releases .File.ContentBaseName }}
+{{- $count := len .releases }}
+<ol class="route" aria-label="{{ $.Title }}'s releases">
+  <li><b>First commit</b><span>{{ .first | time.Format "Jan 2006" }}</span></li>
+  {{- if gt $count $shown }}
+  <li class="skipped older"><span>{{ sub $count $shown }} more releases</span></li>
+  {{- end }}
+  {{- range $i, $_ := last $shown .releases }}
+  <li{{ if lt $i (sub (math.Min $count $shown) 1) }} class="older"{{ end }}><b>{{ .tag }}</b><span>{{ .date | time.Format "Jan 2006" }}</span></li>
+  {{- end }}
+  {{- if not .releases }}
+  <li><b>Latest commit</b><span>{{ .last | time.Format "Jan 2006" }}</span></li>
+  {{- end }}
+  {{- with $.Params.next }}
+  <li class="next"><b>{{ . }}</b><span>Next</span></li>
+  {{- end }}
+</ol>
+{{- end }}

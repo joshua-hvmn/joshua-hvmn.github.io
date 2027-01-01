@@ -1,0 +1,16 @@
+baseURL = "https://joshua-hvmn.github.io/"
+locale = "en-us"
+title = "Joshua"
+disableKinds = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
+
+[params]
+  description = "Command-line tools for Linux, and the release pipelines that ship them."
+  owner = "joshua-hvmn"   # on GitHub: for links, and for bin/releases.sh
+  email = ""              # shown on the home page if it's set
+  images = "https://raw.githubusercontent.com/joshua-hvmn/joshua-hvmn/output"   # graph-dark.svg, stats-dark.svg
+
+[minify]
+  minifyOutput = true
+  [minify.tdewolff.svg]
+    keepComments = false

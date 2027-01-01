@@ -1,0 +1,9 @@
+/* The demo player's colors, from the theme. Loaded with the player. */
+.ap-player.asciinema-player-theme-site {
+  --term-color-background: var(--term_bg); --term-color-foreground: var(--term_ink);
+  --term-color-0: #24343f; --term-color-1: #ff7b72; --term-color-2: #63d08c; --term-color-3: #ffc857;
+  --term-color-4: #74b9ff; --term-color-5: #e59bd0; --term-color-6: #6bd6d6; --term-color-7: #dbe4e8;
+  --term-color-8: #7b909c; --term-color-9: #ff9a92; --term-color-10: #8be0a8; --term-color-11: #ffd985;
+  --term-color-12: #9bcdff; --term-color-13: #f0b8e0; --term-color-14: #97e5e5; --term-color-15: #ffffff;
+}
+div.ap-wrapper, div.ap-player { border-radius: 0; }

@@ -1,0 +1,13 @@
+# A theme: colors only. Any file here shows up in the site's theme menu, under its file name.
+scheme = "light"      # light or dark, for scrollbars and form controls
+bg     = "#ffffff"
+raised = "#f1f4f5"    # boxes on top of the page
+grid   = "#dbe2e5"    # thin lines
+ink    = "#14212b"    # text
+muted  = "#56646e"    # quieter text
+other  = "#a8b0b9"    # graph: repositories that aren't projects
+term_bg  = "#14212b"  # the demos' terminal
+term_ink = "#e8eef1"
+# The projects' lines, numbered from 1 (`lane` in a project's index.md), in the order of the profile's
+# profile.conf. They always have a name beside them, so they can be lighter than text could be.
+lanes = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647", "#1696ad", "#7c410a", "#ce34d2", "#989912"]

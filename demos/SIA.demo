@@ -1,0 +1,14 @@
+title: Menus when you want them, commands when you don't
+size: 100x30
+---
+# SIA's own test mode: docker and git only print what they'd do
+d=$(mktemp -d); cp -r "$SRC/SIA/." "$d"; cd "$d"; sed -i 's/^mock_test_mode=0/mock_test_mode=1/' sia
+grep -q '^mock_test_mode=1' sia || exit
+---
+$ ./sia
+> 3
+> x
+$ ./sia env rotate
+> y
+$ ./sia env list
+> x

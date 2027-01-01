@@ -1,0 +1,59 @@
+# Builds the site on every change, and every week. From main, it goes to GitHub Pages.
+name: pages
+
+on:
+  push:
+    branches: [main, next, "release/**", "hotfix/**"]
+  pull_request:
+  schedule:
+    - cron: "17 15 * * 1" # Mondays, after the profile repository has drawn its images
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  HUGO_VERSION: 0.172.1
+  # From the release's hugo_*_checksums.txt: change both together
+  HUGO_SHA256: 13d36715c8ec7a9996fa7a7e37cc16e21d7199f044aabb4a8a3cc139d860f37f
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Hugo
+        run: |
+          file=hugo_${HUGO_VERSION}_linux-amd64.tar.gz
+          curl -fsSL --retry 3 -O "https://github.com/gohugoio/hugo/releases/download/v$HUGO_VERSION/$file"
+          echo "$HUGO_SHA256  $file" | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/bin"
+          tar -xzf "$file" -C "$RUNNER_TEMP/bin" hugo
+          rm "$file"
+          echo "$RUNNER_TEMP/bin" >>"$GITHUB_PATH"
+      - name: Install shellcheck and shfmt
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq shellcheck shfmt
+      - run: make lint
+      - run: make build
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: public
+
+  # The only job that can change the site, and it runs none of the repository's code
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    concurrency:
+      group: pages
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,0 +1,10 @@
+scheme = "dark"
+bg     = "#0d3b6b"
+raised = "#134a82"
+grid   = "#2b5f95"
+ink    = "#ffffff"
+muted  = "#bcd3e8"
+other  = "#7fa6cb"
+term_bg  = "#082a4e"
+term_ink = "#ffffff"
+lanes = ["#8fd0ff", "#ffab73", "#5fe3c4", "#ffd45c", "#ff9fcb", "#8fe87f", "#c9bbff", "#ff9d9d", "#7be9ff", "#e8b48a", "#e3a5ff", "#d3f06b"]

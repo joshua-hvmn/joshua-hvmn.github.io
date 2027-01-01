@@ -1,0 +1,22 @@
+{{ define "main" }}
+<article style="--lane: var(--lane-{{ .Params.lane }})">
+  <header class="project-head">
+    {{ partial "route.html" . }}
+    <h1>{{ .Title }}</h1>
+    <p class="summary">{{ .Description }}</p>
+    <ul class="links">
+      {{ $repo := printf "https://github.com/%s/%s" site.Params.owner .File.ContentBaseName }}
+      <li><a href="{{ $repo }}">Source on GitHub</a></li>
+      {{ with index hugo.Data.releases .File.ContentBaseName }}{{ if .releases }}<li><a href="{{ $repo }}/releases">Releases</a></li>{{ end }}{{ end }}
+      {{ range .Params.links }}<li><a href="{{ .url }}">{{ .name }}</a></li>{{ end }}
+    </ul>
+  </header>
+  {{ partial "demo.html" . }}
+  <div class="prose">{{ .Content }}</div>
+</article>
+{{ end }}
+{{ define "scripts" }}
+  {{- if .Resources.Get "demo.cast" }}{{ with resources.Get "js/demo.js" | minify | fingerprint }}
+  <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" type="module"></script>
+  {{- end }}{{ end }}
+{{ end }}

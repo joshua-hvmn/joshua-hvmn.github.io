@@ -1,0 +1,17 @@
+title: Headphones off, and the countdown starts
+size: 88x26
+---
+t=$(mktemp -d); export HOME="$t/home" XDG_CONFIG_HOME="$t/home/.config" XDG_RUNTIME_DIR="$t/run" MOCK_LOG="$t/log" MOCK_BT_DIR="$t/bt" MOCK_SD_DIR="$t/sd"
+mkdir -p "$XDG_CONFIG_HOME" "$XDG_RUNTIME_DIR" "$MOCK_BT_DIR" "$MOCK_SD_DIR"; touch "$MOCK_BT_DIR/powered" "$MOCK_SD_DIR/unit" "$MOCK_SD_DIR/active" "$MOCK_SD_DIR/enabled"
+echo 1 >"$MOCK_BT_DIR/connected"
+export PATH="$SRC/bt-reaper/test/mocks:$SRC/bt-reaper:$PATH"
+disconnect() { echo 0 >"$MOCK_BT_DIR/connected"; bt-reaper run --once; }
+later() { echo $(($(date +%s) - 3600)) >"$XDG_RUNTIME_DIR/bt-reaper/since"; bt-reaper run --once; }
+---
+# Bluetooth is on, with headphones connected
+$ bt-reaper status
+$ bt-reaper set timeout 60
+$ disconnect   # the headphones
+$ bt-reaper status
+$ later        # an hour goes by
+$ bt-reaper status

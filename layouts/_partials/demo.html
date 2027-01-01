@@ -1,0 +1,18 @@
+{{- /* A project's demo.cast, if it has one. */ -}}
+{{- with .Resources.Get "demo.cast" }}
+{{- $head := index (split .Content "\n") 0 | transform.Unmarshal }}
+{{- /* asciinema 3 records asciicast v3, which keeps the size under "term" */}}
+{{- $width := $head.width | default $head.term.cols }}
+{{- $height := $head.height | default $head.term.rows }}
+{{- $css := slice (resources.Get "vendor/asciinema-player.css") (resources.Get "css/player.css") | resources.Concat "css/player-all.css" | minify | fingerprint }}
+{{- $js := resources.Get "vendor/asciinema-player.min.js" | fingerprint }}
+<figure class="demo">
+  {{- /* Not "data-poster": Go's templates take that for a URL, and block it. */}}
+  <div class="screen"><div data-cast="{{ .RelPermalink }}" data-css="{{ $css.RelPermalink }}" data-js="{{ $js.RelPermalink }}" data-still="{{ $.Params.still | default "0:03" }}">
+    {{- /* Holds the player's place, at about its shape: letters are 0.616 as wide as they're tall, and lines 1.3333 */}}
+    <p class="waiting" style="aspect-ratio: {{ mul $width 0.616 }} / {{ mul $height 1.3333 }}">Loading the demo</p>
+  </div></div>
+  <noscript><p>The demo needs JavaScript. <a href="{{ .RelPermalink }}">The recording</a> also plays in a terminal, with asciinema.</p></noscript>
+  <figcaption>{{ with $head.title }}<b>{{ . | $.RenderString }}.</b>{{ end }} {{ $.Params.demo_note | $.RenderString }}</figcaption>
+</figure>
+{{- end }}

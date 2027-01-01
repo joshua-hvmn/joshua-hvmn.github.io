@@ -1,0 +1,6 @@
+{{ define "main" }}
+<section>
+  <h2>{{ .Title }}</h2>
+  {{ range .Pages }}{{ partial "project.html" . }}{{ end }}
+</section>
+{{ end }}

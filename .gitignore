@@ -1,0 +1,6 @@
+# Built
+/public/
+/resources/
+/.hugo_build.lock
+# From bin/releases.sh
+/data/releases.json

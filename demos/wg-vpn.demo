@@ -1,0 +1,27 @@
+title: Nothing gets out around the tunnel
+size: 92x28
+isolated: yes
+---
+# The firewall is the real ufw, on copies of its files. NetworkManager and the tunnel are stand-ins, like in wg-vpn's tests.
+t=$(mktemp -d); export HOME="$t/home" XDG_CONFIG_HOME="$t/home/.config" XDG_STATE_HOME="$t/state" MOCK_LOG="$t/log" MOCK_NM_DIR="$t/nm" PS1='$ '
+for d in /etc/ufw /etc/default; do { cp -a "$d" "$t/" && mount --bind "$t/${d##*/}" "$d"; } || exit; done
+{ mkdir -p /run/netns && mount -t tmpfs none /run/netns; } || exit
+mkdir -p "$XDG_CONFIG_HOME" "$t/bin" "$MOCK_NM_DIR"; ip link set lo up; ip netns add internet
+ip link add eth0 type veth peer name up0 netns internet; ip addr add 198.51.100.2/24 dev eth0; ip link set eth0 up; ip route add default via 198.51.100.1
+ip link add wg0 type veth peer name tun0 netns internet; ip addr add 100.64.0.2/24 dev wg0; ip link set wg0 up; ip -n internet addr add 100.64.0.1/24 dev tun0; ip -n internet link set tun0 up
+ip -n internet addr add 198.51.100.1/24 dev up0; ip -n internet addr add 203.0.113.7/32 dev up0; ip -n internet link set up0 up; ip -n internet link set lo up
+cp "$SRC/wg-vpn/test/mocks/nmcli.bash" "$t/bin/nmcli"; printf '#!/bin/bash\nwhile [[ ${1:-} == -* ]]; do shift; done\n[[ $# == 0 ]] || exec "$@"\n' >"$t/bin/sudo"; chmod +x "$t/bin/"*
+printf '[Interface]\nPrivateKey = %s\nAddress = 100.64.0.2/32\nDNS = 100.64.0.1\n[Peer]\nPublicKey = %s\nAllowedIPs = 0.0.0.0/0\nEndpoint = 198.51.100.1:51820\n' "$(wg genkey)" "$(wg genkey | wg pubkey)" >"$t/home/sweden.conf"; chmod 600 "$t/home/sweden.conf"
+export PATH="$t/bin:$SRC/wg-vpn:$PATH"; ufw --force reset >/dev/null 2>&1; ufw default allow outgoing >/dev/null 2>&1; ufw --force enable >/dev/null 2>&1
+cd "$t/home"; wg-vpn init >/dev/null 2>&1 </dev/null; sed -i /fc00/d .config/wg-vpn/subnets.list; wg-vpn config wg "$t/home/sweden.conf" >/dev/null 2>&1 </dev/null
+---
+# A website, reached directly
+$ ping -c1 -W1 203.0.113.7 | tail -3
+$ wg-vpn on
+$ wg-vpn status
+# The same website now, around the tunnel
+$ ping -c1 -W1 203.0.113.7
+# The tunnel itself still answers
+$ ping -c1 -W1 100.64.0.1 | tail -3
+$ wg-vpn off
+$ ping -c1 -W1 203.0.113.7 | tail -3

@@ -1,0 +1,36 @@
+title: Your cheatsheet and your keymaps, one key away
+size: 100x30
+---
+d=$(mktemp -d); export XDG_CONFIG_HOME="$d/c" XDG_DATA_HOME="$d/d" XDG_STATE_HOME="$d/s"; mkdir -p "$d/c/nvim/lua/core"
+cat >"$d/c/nvim/peeksheet.md" <<'X'
+# Things I keep forgetting
+
+- `ci"`   change inside quotes
+- `gv`    select the last selection again
+- `:%s/old/new/gc`   replace, and ask each time
+- `zz`    put the cursor's line in the middle
+- `ctrl-a` / `ctrl-x`   add to or subtract from a number
+X
+cat >"$d/c/nvim/lua/core/keymaps.lua" <<'X'
+vim.g.mapleader = ' '
+vim.keymap.set('n', '<leader>w', '<cmd>write<CR>', { desc = 'Save the file' })
+vim.keymap.set('n', '<leader>q', '<cmd>quit<CR>', { desc = 'Close the window' })
+vim.keymap.set('n', '<leader>n', '<cmd>nohlsearch<CR>', { desc = 'Clear the search highlight' })
+X
+cat >"$d/c/nvim/init.lua" <<X
+vim.opt.rtp:append '$SRC/peeksheet.nvim'
+vim.opt.termguicolors = true; vim.opt.number = true; vim.opt.shortmess:append 'I'; vim.cmd 'colorscheme habamax'
+require 'core.keymaps'
+require('peeksheet').setup { title = ' Peeksheet ' }
+vim.keymap.set('n', '<leader>h', '<cmd>Peeksheet<CR>', { desc = 'Open Peeksheet' })
+X
+cd "$SRC/peeksheet.nvim"
+---
+$ nvim lua/peeksheet/search.lua
+@ 1
+.  h
+@ 2.5
+. jjjjjjjjjjjjjj
+@ 1.5
+. \eq
+@ 1

@@ -1,0 +1,17 @@
+{{- /* One of the profile README's images, put in the page itself so it can be hovered over and takes
+       the page's theme: its dark version's colors become the theme's variables. */ -}}
+{{- $svg := "" }}
+{{- with try (resources.GetRemote (printf "%s/%s-dark.svg" site.Params.images .name)) }}
+  {{- with .Err }}
+    {{- if hugo.IsServer }}{{ warnf "no %s: %s" $.name . }}{{ else }}{{ errorf "no %s: %s" $.name . }}{{ end }}
+  {{- else with .Value }}{{ $svg = .Content }}{{ end }}
+{{- end }}
+{{- $dark := dict "#0d1117" "bg" "#1c2128" "raised" "#f0f6fc" "ink" "#9198a1" "muted" "#21262d" "grid" "#59636e" "other"
+  "#338ced" "lane-1" "#e76624" "lane-2" "#00a888" "lane-3" "#d28e05" "lane-4" "#e24d8b" "lane-5" "#0aac23" "lane-6"
+  "#9887ef" "lane-7" "#eb6263" "lane-8" "#0eb0d0" "lane-9" "#9a5505" "lane-10" "#a522d2" "lane-11" "#87af16" "lane-12" }}
+{{- range $color, $name := $dark }}{{ $svg = replace $svg $color (printf "var(--%s)" $name) }}{{ end }}
+{{- /* Tab would stop at every bar on the way to the links; tapping still works. */ -}}
+{{- $svg = replace $svg "tabindex=\"0\"" "tabindex=\"-1\"" }}
+{{- $svg = replace $svg "id=\"page\"" (printf "role=\"img\" aria-label=\"%s\"" .label) }}
+{{- $svg = replaceRE "<title>[^<]*</title>" "" $svg }}
+<div class="chart {{ .name }}">{{ $svg | safeHTML }}</div>

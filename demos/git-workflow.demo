@@ -1,0 +1,24 @@
+title: Cut a release, with a prerelease first
+size: 88x30
+---
+export PATH="$SRC/git-workflow/bin:$PATH" GIT_CONFIG_GLOBAL="$(mktemp)" GIT_CONFIG_NOSYSTEM=1 XDG_CONFIG_HOME="$(mktemp -d)"
+git config --global user.name Demo; git config --global user.email demo@example.com
+git config --global init.defaultBranch main; git config --global advice.detachedHead false
+git config --global workflow.integrate merge; git config --global color.ui always
+git workflow aliases install >/dev/null
+d=$(mktemp -d); git init -q --bare "$d/remote.git"; git clone -q "$d/remote.git" "$d/app" 2>/dev/null; cd "$d/app"
+echo v1.3.2 >VERSION; echo hello >app.txt; git add .; git commit -qm "first version"; git tag -a v1.3.2 -m v1.3.2
+git push -q origin main main:next v1.3.2; git switch -q next
+---
+$ git b status
+$ git b start release minor
+> y
+$ echo "a fix" >>app.txt && git commit -qam "fix the release"
+$ git b pre
+> y
+> y
+$ git b status
+$ git b finish
+> y
+> y
+$ git log --oneline --graph --decorate -7

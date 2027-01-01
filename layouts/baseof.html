@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- $title := cond .IsHome (printf "%s: %s" site.Title site.Params.owner) (printf "%s, by %s" .Title site.Title) }}
+  {{- $description := .Description | default site.Params.description }}
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $description }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" href="{{ "favicon.svg" | relURL }}">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+  {{- with resources.Get "css/site.css" | resources.ExecuteAsTemplate "css/site.css" . | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{- end }}
+</head>
+<body>
+  <header class="wrap bar">
+    <a class="home" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+    <a href="{{ "/" | relURL }}#projects">Projects</a>
+    <a href="https://github.com/{{ site.Params.owner }}">GitHub</a>
+    <label hidden><span>Theme</span>
+      <select id="theme">
+        <option value="">System</option>
+        {{- range $name, $_ := hugo.Data.themes }}
+        <option>{{ $name }}</option>
+        {{- end }}
+      </select>
+    </label>
+  </header>
+  <main class="wrap">{{ block "main" . }}{{ end }}</main>
+  <footer><div class="wrap">
+    Drawn from git history and rebuilt every week. No trackers, no cookies. <a href="https://github.com/{{ site.Params.owner }}/{{ site.Params.owner }}.github.io">This site’s source</a>
+  </div></footer>
+  {{- with resources.Get "js/theme.js" | minify | fingerprint }}
+  <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+  {{- end }}
+  {{ block "scripts" . }}{{ end }}
+</body>
+</html>
