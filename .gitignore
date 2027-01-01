@@ -2,5 +2,6 @@
 /public/
 /resources/
 /.hugo_build.lock
-# From bin/releases.sh
-/data/releases.json
+# From graph/draw.sh and demos/record.sh. Published on the `output` branch.
+/output/
+__pycache__/

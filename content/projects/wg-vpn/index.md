@@ -4,7 +4,6 @@ description = "A WireGuard client manager with a kill-switch: if the tunnel drop
 weight = 20
 lane = 4
 next = "Rewrite in Go"
-still = "0:27"
 demo_note = "Recorded in an isolated network with a real `ufw` firewall. NetworkManager and the tunnel are stand-ins, like in the project's own tests."
 +++
 

@@ -2,5 +2,5 @@
   {{ partial "route.html" . }}
   <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
   <p>{{ .Description }}</p>
-  {{ if .Resources.Get "demo.cast" }}<p class="more"><a href="{{ .RelPermalink }}" aria-label="Watch the {{ .Title }} demo">Watch the demo</a></p>{{ end }}
+  {{ if partial "cast.html" . }}<p class="more"><a href="{{ .RelPermalink }}" aria-label="Watch the {{ .Title }} demo">Watch the demo</a></p>{{ end }}
 </article>

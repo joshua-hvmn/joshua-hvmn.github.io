@@ -6,9 +6,23 @@ enableRobotsTXT = true
 
 [params]
   description = "Command-line tools for Linux, and the release pipelines that ship them."
-  owner = "joshua-hvmn"   # on GitHub: for links, and for bin/releases.sh
+  owner = "joshua-hvmn"   # on GitHub: for links, and for the scripts in graph/ and demos/
   email = ""              # shown on the home page if it's set
-  images = "https://raw.githubusercontent.com/joshua-hvmn/joshua-hvmn/output"   # graph-dark.svg, stats-dark.svg
+
+# What graph/draw.sh and demos/record.sh make goes in output/
+[module]
+  [[module.mounts]]
+    source = "output"
+    target = "assets/output"
+  [[module.mounts]]
+    source = "output/releases.json"
+    target = "data/releases.json"
+  [[module.mounts]] # Hugo's own defaults for these two, which naming any replaces
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "data"
+    target = "data"
 
 [minify]
   minifyOutput = true

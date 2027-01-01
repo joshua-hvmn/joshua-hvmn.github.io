@@ -4,7 +4,6 @@ description = "Git subcommands that make your branching model the easy path, and
 weight = 10
 lane = 2
 next = "Release flow"
-still = "0:21"
 demo_note = "Recorded in a throwaway repository. `git b pre` tags a release candidate that CI can build, and `git b finish` merges, tags and pushes in one go."
 +++
 

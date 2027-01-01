@@ -4,7 +4,6 @@ description = "Your own cheatsheet and your keymaps, in a floating Neovim window
 weight = 60
 lane = 3
 next = "Signed releases"
-still = "0:07"
 demo_note = "Neovim with a small config, pressing `<leader>h`."
 +++
 
