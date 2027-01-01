@@ -10,8 +10,12 @@ later() { echo $(($(date +%s) - 3600)) >"$XDG_RUNTIME_DIR/bt-reaper/since"; bt-r
 ---
 # Bluetooth is on, with headphones connected
 $ bt-reaper status
+= on, 1 device(s) connected
 $ bt-reaper set timeout 60
 $ disconnect   # the headphones
 $ bt-reaper status
+= on, 0 device(s) connected
+*
 $ later        # an hour goes by
+= powered off: No devices connected for 60 min
 $ bt-reaper status

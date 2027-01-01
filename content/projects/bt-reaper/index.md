@@ -3,7 +3,6 @@ title = "bt-reaper"
 description = "Turns Bluetooth off once nothing has been connected for a while."
 weight = 50
 lane = 5
-still = "0:18"
 demo_note = "The real program, with a stand-in for the Bluetooth adapter and the clock moved forward an hour."
 +++
 

@@ -1,4 +1,4 @@
-{{- /* A project's line: its first commit, its last releases (or its last commit), and what's next. From data/releases.json. */ -}}
+{{- /* A project's line: its first commit, its last releases (or its last commit), and what's next. From graph/draw.sh. */ -}}
 {{- $shown := 4 }}
 {{- with index hugo.Data.releases .File.ContentBaseName }}
 {{- $count := len .releases }}

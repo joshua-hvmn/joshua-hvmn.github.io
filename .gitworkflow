@@ -1,5 +1,6 @@
 # git flow, read by git-workflow (https://github.com/joshua-hvmn/git-workflow): pull requests for
-# topics, and releases and hotfixes merged locally.
+# topics, and releases and hotfixes merged locally. The graphs and recordings are on `output`,
+# outside the flow.
 [workflow]
     flow = gitflow
 

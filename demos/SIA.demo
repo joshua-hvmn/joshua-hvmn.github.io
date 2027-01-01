@@ -6,9 +6,14 @@ d=$(mktemp -d); cp -r "$SRC/SIA/." "$d"; cd "$d"; sed -i 's/^mock_test_mode=0/mo
 grep -q '^mock_test_mode=1' sia || exit
 ---
 $ ./sia
+= SIA Main Menu
+*
 > 3
+= SIA Environment Menu
 > x
 $ ./sia env rotate
 > y
+= Secret key was generated
 $ ./sia env list
+= SEARXNG_HOSTNAME=localhost
 > x

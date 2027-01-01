@@ -1,0 +1,2 @@
+{{- /* A project's recording: a demo.cast next to its index.md, or the one demos/record.sh made. */ -}}
+{{- return (.Resources.Get "demo.cast" | default (resources.Get (printf "output/%s.cast" .File.ContentBaseName))) -}}

@@ -1,4 +1,6 @@
-# Builds the site on every change, and every week. From main, it goes to GitHub Pages.
+# Draws the graphs, records the demos and builds the site: on every change, and every week to pick up
+# what's new in the projects. From main, the site goes to GitHub Pages, and the graphs and recordings
+# to the `output` branch, so no bot ever commits to main or next.
 name: pages
 
 on:
@@ -6,7 +8,7 @@ on:
     branches: [main, next, "release/**", "hotfix/**"]
   pull_request:
   schedule:
-    - cron: "17 15 * * 1" # Mondays, after the profile repository has drawn its images
+    - cron: "17 13 * * 1" # Mondays
   workflow_dispatch:
 
 permissions:
@@ -18,8 +20,11 @@ env:
   HUGO_SHA256: 13d36715c8ec7a9996fa7a7e37cc16e21d7199f044aabb4a8a3cc139d860f37f
 
 jobs:
+  # Runs the projects' code, for the demos, so it can't write to anything. On a pull request,
+  # download `output` from the run's page to see the graphs and recordings before merging.
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -33,15 +38,26 @@ jobs:
           tar -xzf "$file" -C "$RUNNER_TEMP/bin" hugo
           rm "$file"
           echo "$RUNNER_TEMP/bin" >>"$GITHUB_PATH"
-      - name: Install shellcheck and shfmt
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq shellcheck shfmt
+      - name: Install the linters, and what the demos use
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq shellcheck shfmt neovim ufw wireguard-tools conntrack iproute2 iputils-ping
       - run: make lint
+      - name: Start from the last recordings, so only the demos that changed are recorded
+        run: make output || mkdir -p output # there are none the first time
+      - run: make draw
+      - run: make demos
       - run: make build
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: output
+          path: output/
+          if-no-files-found: error
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: public
 
-  # The only job that can change the site, and it runs none of the repository's code
+  # These two are the only jobs that can change anything, and they run none of the repository's code
   deploy:
     needs: build
     if: github.ref == 'refs/heads/main'
@@ -57,3 +73,29 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  output:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: output
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: output
+          path: output
+      - name: Replace the output branch
+        working-directory: output
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git init --quiet --initial-branch=output
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .
+          git commit --quiet --message='Graphs and recordings, made by the pages workflow on main'
+          git push --force "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" output

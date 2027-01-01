@@ -17,11 +17,18 @@ cd "$t/home"; wg-vpn init >/dev/null 2>&1 </dev/null; sed -i /fc00/d .config/wg-
 ---
 # A website, reached directly
 $ ping -c1 -W1 203.0.113.7 | tail -3
+= 1 received
 $ wg-vpn on
+= VPN + killswitch active
 $ wg-vpn status
 # The same website now, around the tunnel
 $ ping -c1 -W1 203.0.113.7
+= 100% packet loss
+*
 # The tunnel itself still answers
 $ ping -c1 -W1 100.64.0.1 | tail -3
+= 1 received
 $ wg-vpn off
+= VPN off
 $ ping -c1 -W1 203.0.113.7 | tail -3
+= 1 received
