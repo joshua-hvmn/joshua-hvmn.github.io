@@ -56,7 +56,8 @@ footer { border-top: 1px solid var(--grid); margin-top: 5rem; padding-block: 1.5
   .chart svg { width: 36rem; }
   .chart.graph { direction: rtl; } /* starts at the newest end, where the names are */
   .chart.graph svg { direction: ltr; }
-  .bar { column-gap: 1rem; }
+  .bar .home { flex-basis: 100%; }
+  .bar label { margin-inline-start: auto; }
   .bar label span { position: absolute; clip-path: inset(50%); }
 }
 section { padding-top: clamp(3rem, 7vw, 5rem); }
