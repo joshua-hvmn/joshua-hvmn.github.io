@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="page" viewBox="0 0 640 286">
+<title>My code by language</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.a{font-size:16px;fill:#1f2328}.b{font-size:13px;fill:#59636e}
+.t{font-size:13px;font-weight:600;fill:#1f2328}svg:target{background:#ffffff}
+.tip{pointer-events:none}.spot{outline:none}
+.spot:hover>.tip,.spot:focus-visible>.tip{visibility:visible}.spot:hover>rect,.spot:focus-visible>rect{fill-opacity:.1}
+@media (hover:none){.spot:focus>.tip{visibility:visible}.spot:focus>rect{fill-opacity:.1}}
+.line{fill:none;stroke-width:2;stroke-linecap:round}
+.dot{stroke:#ffffff;stroke-width:1.5}
+@media (prefers-reduced-motion:no-preference){
+.line{animation:draw 1.4s ease-out backwards}
+.fade{animation:fade .6s ease-out backwards}
+.up{animation:up .5s ease-out backwards;transform-box:fill-box;transform-origin:bottom}
+.across{animation:across .8s ease-out backwards;transform-box:fill-box;transform-origin:left}
+.dot{animation:pop .35s ease-out backwards;transform-box:fill-box;transform-origin:center}
+@keyframes draw{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+@keyframes fade{from{opacity:0}}
+@keyframes up{from{transform:scaleY(0)}}
+@keyframes across{from{transform:scaleX(0)}}
+@keyframes pop{from{transform:scale(0)}}
+}</style>
+<text x="10.0" y="30.0" class="b" text-anchor="start">code by language, in each project's color (gray: other repos)</text>
+<text x="10.0" y="58.0" class="a" text-anchor="start">Shell</text>
+<g class="across" style="animation-delay:0.48s"><rect x="118.0" y="47" width="51.6" height="12" rx="1.5" fill="#257de0"/><rect x="171.6" y="47" width="215.2" height="12" rx="1.5" fill="#f47230"/><rect x="388.9" y="47" width="78.7" height="12" rx="1.5" fill="#f2a600"/><rect x="469.6" y="47" width="18.8" height="12" rx="1.5" fill="#ee7fac"/><rect x="490.4" y="47" width="91.0" height="12" rx="1.5" fill="#008a17"/><rect x="583.3" y="47" width="2.7" height="12" rx="1.5" fill="#a8b0b9"/></g>
+<text x="594.0" y="57.0" class="b" text-anchor="start">76%</text>
+<text x="10.0" y="84.0" class="a" text-anchor="start">Lua</text>
+<g class="across" style="animation-delay:0.56s"><rect x="118.0" y="73" width="10.8" height="12" rx="1.5" fill="#00b894"/><rect x="130.8" y="73" width="41.2" height="12" rx="1.5" fill="#a8b0b9"/></g>
+<text x="180.0" y="83.0" class="b" text-anchor="start">9.1%</text>
+<text x="10.0" y="110.0" class="a" text-anchor="start">Makefile</text>
+<g class="across" style="animation-delay:0.64s"><rect x="118.0" y="99" width="10.6" height="12" rx="1.5" fill="#f47230"/><rect x="130.6" y="99" width="3.8" height="12" rx="1.5" fill="#f2a600"/><rect x="136.5" y="99" width="2.9" height="12" rx="1.5" fill="#ee7fac"/><rect x="141.3" y="99" width="2.0" height="12" rx="1.5" fill="#008a17"/><rect x="145.3" y="99" width="0.5" height="12" rx="1.5" fill="#a8b0b9"/></g>
+<text x="151.8" y="109.0" class="b" text-anchor="start">4.5%</text>
+<text x="10.0" y="136.0" class="a" text-anchor="start">HTML</text>
+<g class="across" style="animation-delay:0.72s"><rect x="118.0" y="125" width="14.2" height="12" rx="1.5" fill="#a8b0b9"/></g>
+<text x="140.2" y="135.0" class="b" text-anchor="start">2.6%</text>
+<text x="10.0" y="162.0" class="a" text-anchor="start">Python</text>
+<g class="across" style="animation-delay:0.80s"><rect x="118.0" y="151" width="6.7" height="12" rx="1.5" fill="#f2a600"/><rect x="126.7" y="151" width="5.1" height="12" rx="1.5" fill="#a8b0b9"/></g>
+<text x="139.8" y="161.0" class="b" text-anchor="start">2.6%</text>
+<text x="10.0" y="188.0" class="a" text-anchor="start">Awk</text>
+<g class="across" style="animation-delay:0.88s"><rect x="118.0" y="177" width="12.4" height="12" rx="1.5" fill="#a8b0b9"/></g>
+<text x="138.4" y="187.0" class="b" text-anchor="start">2.3%</text>
+<text x="10.0" y="214.0" class="a" text-anchor="start">CSS</text>
+<g class="across" style="animation-delay:0.96s"><rect x="118.0" y="203" width="8.5" height="12" rx="1.5" fill="#a8b0b9"/></g>
+<text x="134.5" y="213.0" class="b" text-anchor="start">1.7%</text>
+<text x="10.0" y="240.0" class="a" text-anchor="start">JavaScript</text>
+<g class="across" style="animation-delay:1.04s"><rect x="118.0" y="229" width="3.8" height="12" rx="1.5" fill="#a8b0b9"/></g>
+<text x="129.8" y="239.0" class="b" text-anchor="start">0.9%</text>
+<text x="10.0" y="266.0" class="a" text-anchor="start">Dockerfile</text>
+<g class="across" style="animation-delay:1.12s"><rect x="118.0" y="255" width="0.5" height="12" rx="1.5" fill="#f2a600"/></g>
+<text x="124.5" y="265.0" class="b" text-anchor="start">0.1%</text>
+<g class="spot" tabindex="0"><rect x="4.0" y="40.0" width="632.0" height="26.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="191.4" y="70.0" width="257.2" height="138" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="201.4" y="88.0" class="t" text-anchor="start">Shell, 619 KB</text>
+<rect x="201.4" y="98.0" width="9" height="9" rx="2" fill="#f47230"/><text x="217.4" y="106.0" class="b" text-anchor="start">git-workflow 286 KB</text>
+<rect x="201.4" y="116.0" width="9" height="9" rx="2" fill="#008a17"/><text x="217.4" y="124.0" class="b" text-anchor="start">gh-release-key 122 KB</text>
+<rect x="201.4" y="134.0" width="9" height="9" rx="2" fill="#f2a600"/><text x="217.4" y="142.0" class="b" text-anchor="start">wg-vpn 106 KB</text>
+<rect x="201.4" y="152.0" width="9" height="9" rx="2" fill="#257de0"/><text x="217.4" y="160.0" class="b" text-anchor="start">SIA 71 KB</text>
+<rect x="201.4" y="170.0" width="9" height="9" rx="2" fill="#ee7fac"/><text x="217.4" y="178.0" class="b" text-anchor="start">bt-reaper 27 KB</text>
+<rect x="201.4" y="188.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="217.4" y="196.0" class="b" text-anchor="start">joshua-hvmn.github.io 6.1 KB</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="4.0" y="66.0" width="632.0" height="26.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="223.0" y="96.0" width="194.0" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="233.0" y="114.0" class="t" text-anchor="start">Lua, 74 KB</text>
+<rect x="233.0" y="124.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="249.0" y="132.0" class="b" text-anchor="start">my-nvim-config 57 KB</text>
+<rect x="233.0" y="142.0" width="9" height="9" rx="2" fill="#00b894"/><text x="249.0" y="150.0" class="b" text-anchor="start">peeksheet.nvim 17 KB</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="4.0" y="92.0" width="632.0" height="26.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="179.6" y="122.0" width="280.9" height="120" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="189.6" y="140.0" class="t" text-anchor="start">Makefile, 37 KB</text>
+<rect x="189.6" y="150.0" width="9" height="9" rx="2" fill="#f47230"/><text x="205.6" y="158.0" class="b" text-anchor="start">git-workflow 17 KB</text>
+<rect x="189.6" y="168.0" width="9" height="9" rx="2" fill="#f2a600"/><text x="205.6" y="176.0" class="b" text-anchor="start">wg-vpn 7.7 KB</text>
+<rect x="189.6" y="186.0" width="9" height="9" rx="2" fill="#ee7fac"/><text x="205.6" y="194.0" class="b" text-anchor="start">bt-reaper 6.4 KB</text>
+<rect x="189.6" y="204.0" width="9" height="9" rx="2" fill="#008a17"/><text x="205.6" y="212.0" class="b" text-anchor="start">gh-release-key 5.3 KB</text>
+<rect x="189.6" y="222.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="205.6" y="230.0" class="b" text-anchor="start">joshua-hvmn.github.io 636 bytes</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="4.0" y="118.0" width="632.0" height="26.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="191.4" y="48.0" width="257.2" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="201.4" y="66.0" class="t" text-anchor="start">HTML, 21 KB</text>
+<rect x="201.4" y="76.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="217.4" y="84.0" class="b" text-anchor="start">fcc-certs-and-code 14 KB</text>
+<rect x="201.4" y="94.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="217.4" y="102.0" class="b" text-anchor="start">joshua-hvmn.github.io 7.6 KB</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="4.0" y="144.0" width="632.0" height="26.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="191.4" y="74.0" width="257.2" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="201.4" y="92.0" class="t" text-anchor="start">Python, 21 KB</text>
+<rect x="201.4" y="102.0" width="9" height="9" rx="2" fill="#f2a600"/><text x="217.4" y="110.0" class="b" text-anchor="start">wg-vpn 11 KB</text>
+<rect x="201.4" y="120.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="217.4" y="128.0" class="b" text-anchor="start">joshua-hvmn.github.io 9.3 KB</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="4.0" y="170.0" width="632.0" height="26.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="195.3" y="118.0" width="249.3" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="205.3" y="136.0" class="t" text-anchor="start">Awk, 19 KB</text>
+<rect x="205.3" y="146.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="221.3" y="154.0" class="b" text-anchor="start">joshua-hvmn.github.io 19 KB</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="4.0" y="196.0" width="632.0" height="26.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="191.4" y="126.0" width="257.2" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="201.4" y="144.0" class="t" text-anchor="start">CSS, 14 KB</text>
+<rect x="201.4" y="154.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="217.4" y="162.0" class="b" text-anchor="start">joshua-hvmn.github.io 7.6 KB</text>
+<rect x="201.4" y="172.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="217.4" y="180.0" class="b" text-anchor="start">fcc-certs-and-code 6.3 KB</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="4.0" y="222.0" width="632.0" height="26.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="191.4" y="152.0" width="257.2" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="201.4" y="170.0" class="t" text-anchor="start">JavaScript, 7.7 KB</text>
+<rect x="201.4" y="180.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="217.4" y="188.0" class="b" text-anchor="start">fcc-certs-and-code 5.6 KB</text>
+<rect x="201.4" y="198.0" width="9" height="9" rx="2" fill="#a8b0b9"/><text x="217.4" y="206.0" class="b" text-anchor="start">joshua-hvmn.github.io 2.1 KB</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="4.0" y="248.0" width="632.0" height="26.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="219.1" y="196.0" width="201.9" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="229.1" y="214.0" class="t" text-anchor="start">Dockerfile, 700 bytes</text>
+<rect x="229.1" y="224.0" width="9" height="9" rx="2" fill="#f2a600"/><text x="245.1" y="232.0" class="b" text-anchor="start">wg-vpn 700 bytes</text>
+</g></g>
+</svg>

@@ -1,0 +1,383 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="page" viewBox="0 0 640 440">
+<title>My projects as a git graph</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.a{font-size:16px;fill:#1f2328}.b{font-size:13px;fill:#59636e}
+.t{font-size:13px;font-weight:600;fill:#1f2328}svg:target{background:#ffffff}
+.tip{pointer-events:none}.spot{outline:none}
+.spot:hover>.tip,.spot:focus-visible>.tip{visibility:visible}.spot:hover>rect,.spot:focus-visible>rect{fill-opacity:.1}
+@media (hover:none){.spot:focus>.tip{visibility:visible}.spot:focus>rect{fill-opacity:.1}}
+.line{fill:none;stroke-width:2;stroke-linecap:round}
+.dot{stroke:#ffffff;stroke-width:1.5}
+@media (prefers-reduced-motion:no-preference){
+.line{animation:draw 1.4s ease-out backwards}
+.fade{animation:fade .6s ease-out backwards}
+.up{animation:up .5s ease-out backwards;transform-box:fill-box;transform-origin:bottom}
+.across{animation:across .8s ease-out backwards;transform-box:fill-box;transform-origin:left}
+.dot{animation:pop .35s ease-out backwards;transform-box:fill-box;transform-origin:center}
+@keyframes draw{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+@keyframes fade{from{opacity:0}}
+@keyframes up{from{transform:scaleY(0)}}
+@keyframes across{from{transform:scaleX(0)}}
+@keyframes pop{from{transform:scale(0)}}
+}</style>
+<path d="M95.2 58V384" stroke="#e4e8ec"/>
+<text x="95.2" y="401.0" class="b" text-anchor="middle">2026</text>
+<path d="M191.5 58V384" stroke="#e4e8ec"/>
+<text x="191.5" y="401.0" class="b" text-anchor="middle">Apr</text>
+<path d="M288.9 58V384" stroke="#e4e8ec"/>
+<text x="288.9" y="401.0" class="b" text-anchor="middle">Jul</text>
+<path d="M387.4 58V384" stroke="#e4e8ec"/>
+<text x="387.4" y="401.0" class="b" text-anchor="middle">Oct</text>
+<path d="M10 58H38" stroke="#59636e" stroke-width="2" stroke-dasharray="4 5"/>
+<path class="line" pathLength="1" d="M38 58H488" stroke="#59636e"/>
+<text x="502.0" y="63.0" class="b" text-anchor="start">main</text>
+<path class="fade" style="animation-delay:1.8s" d="M301.8 374H488" stroke="#257de0" stroke-width="2" opacity=".3"/>
+<path class="line" pathLength="1" style="animation-delay:0.38s" d="M46.0 58Q54.0 58 54.0 66V366Q54.0 374 62.0 374H301.8" stroke="#257de0"/>
+<rect class="up" style="animation-delay:0.42s" x="63.0" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.44s" x="70.5" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.46s" x="78.0" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<circle class="dot" style="animation-delay:0.46s" cx="80.7" cy="374" r="4" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.49s" x="85.5" y="339.9" width="5.5" height="27.1" rx="1.5" fill="#257de0"/>
+<circle class="dot" style="animation-delay:0.49s" cx="88.2" cy="374" r="4" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.51s" x="93.0" y="339.9" width="5.5" height="27.1" rx="1.5" fill="#257de0"/>
+<circle class="dot" style="animation-delay:0.51s" cx="95.7" cy="374" r="4" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.54s" x="100.5" y="334.4" width="5.5" height="32.6" rx="1.5" fill="#257de0"/>
+<circle class="dot" style="animation-delay:0.54s" cx="103.2" cy="374" r="4" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.56s" x="108.0" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<circle class="dot" style="animation-delay:0.56s" cx="110.7" cy="374" r="4" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.59s" x="115.4" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<circle class="dot" style="animation-delay:0.59s" cx="118.2" cy="374" r="4" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.61s" x="122.9" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<circle class="dot" style="animation-delay:0.61s" cx="125.7" cy="374" r="4" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.71s" x="152.9" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<circle class="dot" style="animation-delay:0.71s" cx="155.7" cy="374" r="4" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.78s" x="175.4" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<circle class="dot" style="animation-delay:0.78s" cx="178.1" cy="374" r="4" fill="#257de0"/>
+<rect class="up" style="animation-delay:0.83s" x="190.4" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<rect class="up" style="animation-delay:1.08s" x="265.3" y="350.7" width="5.5" height="16.3" rx="1.5" fill="#257de0"/>
+<rect class="up" style="animation-delay:1.10s" x="272.8" y="356.1" width="5.5" height="10.9" rx="1.5" fill="#257de0"/>
+<rect class="up" style="animation-delay:1.13s" x="280.3" y="329.0" width="5.5" height="38.0" rx="1.5" fill="#257de0"/>
+<rect class="up" style="animation-delay:1.15s" x="287.8" y="350.7" width="5.5" height="16.3" rx="1.5" fill="#257de0"/>
+<rect class="up" style="animation-delay:1.18s" x="295.3" y="361.6" width="5.5" height="5.4" rx="1.5" fill="#257de0"/>
+<text x="502.0" y="373.0" class="a" text-anchor="start">SIA</text>
+<text x="502.0" y="389.0" class="b" text-anchor="start">v3.3.3</text>
+<path class="fade" style="animation-delay:1.8s" d="M436.6 322H488" stroke="#f47230" stroke-width="2" opacity=".3"/>
+<path class="line" pathLength="1" style="animation-delay:0.48s" d="M76.0 58Q84.0 58 84.0 66V314Q84.0 322 92.0 322H436.6" stroke="#f47230"/>
+<rect class="up" style="animation-delay:0.51s" x="93.0" y="304.1" width="5.5" height="10.9" rx="1.5" fill="#f47230"/>
+<circle class="dot" style="animation-delay:0.51s" cx="95.7" cy="322" r="4" fill="#f47230"/>
+<rect class="up" style="animation-delay:0.66s" x="137.9" y="309.6" width="5.5" height="5.4" rx="1.5" fill="#f47230"/>
+<rect class="up" style="animation-delay:0.69s" x="145.4" y="298.7" width="5.5" height="16.3" rx="1.5" fill="#f47230"/>
+<circle class="dot" style="animation-delay:0.69s" cx="148.2" cy="322" r="4" fill="#f47230"/>
+<rect class="up" style="animation-delay:0.71s" x="152.9" y="309.6" width="5.5" height="5.4" rx="1.5" fill="#f47230"/>
+<circle class="dot" style="animation-delay:0.71s" cx="155.7" cy="322" r="4" fill="#f47230"/>
+<rect class="up" style="animation-delay:1.08s" x="265.3" y="309.6" width="5.5" height="5.4" rx="1.5" fill="#f47230"/>
+<rect class="up" style="animation-delay:1.45s" x="377.7" y="298.7" width="5.5" height="16.3" rx="1.5" fill="#f47230"/>
+<circle class="dot" style="animation-delay:1.45s" cx="380.4" cy="322" r="4" fill="#f47230"/>
+<rect class="up" style="animation-delay:1.47s" x="385.2" y="282.4" width="5.5" height="32.6" rx="1.5" fill="#f47230"/>
+<circle class="dot" style="animation-delay:1.47s" cx="387.9" cy="322" r="4" fill="#f47230"/>
+<rect class="up" style="animation-delay:1.50s" x="392.7" y="298.7" width="5.5" height="16.3" rx="1.5" fill="#f47230"/>
+<circle class="dot" style="animation-delay:1.50s" cx="395.4" cy="322" r="4" fill="#f47230"/>
+<rect class="up" style="animation-delay:1.52s" x="400.2" y="304.1" width="5.5" height="10.9" rx="1.5" fill="#f47230"/>
+<circle class="dot" style="animation-delay:1.52s" cx="402.9" cy="322" r="4" fill="#f47230"/>
+<rect class="up" style="animation-delay:1.55s" x="407.7" y="309.6" width="5.5" height="5.4" rx="1.5" fill="#f47230"/>
+<rect class="up" style="animation-delay:1.57s" x="415.1" y="304.1" width="5.5" height="10.9" rx="1.5" fill="#f47230"/>
+<rect class="up" style="animation-delay:1.59s" x="422.6" y="304.1" width="5.5" height="10.9" rx="1.5" fill="#f47230"/>
+<rect class="up" style="animation-delay:1.62s" x="430.1" y="298.7" width="5.5" height="16.3" rx="1.5" fill="#f47230"/>
+<circle class="dot" style="animation-delay:1.62s" cx="432.9" cy="322" r="4" fill="#f47230"/>
+<text x="502.0" y="321.0" class="a" text-anchor="start">git-workflow</text>
+<text x="502.0" y="337.0" class="b" text-anchor="start">v3.1.0</text>
+<path class="fade" style="animation-delay:1.8s" d="M279.3 270H488" stroke="#00b894" stroke-width="2" opacity=".3"/>
+<path class="line" pathLength="1" style="animation-delay:1.04s" d="M248.3 58Q256.3 58 256.3 66V262Q256.3 270 264.3 270H279.3" stroke="#00b894"/>
+<rect class="up" style="animation-delay:1.08s" x="265.3" y="257.6" width="5.5" height="5.4" rx="1.5" fill="#00b894"/>
+<rect class="up" style="animation-delay:1.10s" x="272.8" y="246.7" width="5.5" height="16.3" rx="1.5" fill="#00b894"/>
+<text x="502.0" y="275.0" class="a" text-anchor="start">peeksheet.nvim</text>
+<path class="fade" style="animation-delay:1.8s" d="M451.6 218H488" stroke="#f2a600" stroke-width="2" opacity=".3"/>
+<path class="line" pathLength="1" style="animation-delay:1.29s" d="M323.2 58Q331.2 58 331.2 66V210Q331.2 218 339.2 218H451.6" stroke="#f2a600"/>
+<rect class="up" style="animation-delay:1.32s" x="340.2" y="189.3" width="5.5" height="21.7" rx="1.5" fill="#f2a600"/>
+<rect class="up" style="animation-delay:1.35s" x="347.7" y="200.1" width="5.5" height="10.9" rx="1.5" fill="#f2a600"/>
+<rect class="up" style="animation-delay:1.37s" x="355.2" y="183.9" width="5.5" height="27.1" rx="1.5" fill="#f2a600"/>
+<circle class="dot" style="animation-delay:1.37s" cx="358.0" cy="218" r="4" fill="#f2a600"/>
+<rect class="up" style="animation-delay:1.40s" x="362.7" y="183.9" width="5.5" height="27.1" rx="1.5" fill="#f2a600"/>
+<rect class="up" style="animation-delay:1.42s" x="370.2" y="205.6" width="5.5" height="5.4" rx="1.5" fill="#f2a600"/>
+<rect class="up" style="animation-delay:1.62s" x="430.1" y="194.7" width="5.5" height="16.3" rx="1.5" fill="#f2a600"/>
+<circle class="dot" style="animation-delay:1.62s" cx="432.9" cy="218" r="4" fill="#f2a600"/>
+<rect class="up" style="animation-delay:1.67s" x="445.1" y="205.6" width="5.5" height="5.4" rx="1.5" fill="#f2a600"/>
+<circle class="dot" style="animation-delay:1.67s" cx="447.9" cy="218" r="4" fill="#f2a600"/>
+<text x="502.0" y="217.0" class="a" text-anchor="start">wg-vpn</text>
+<text x="502.0" y="233.0" class="b" text-anchor="start">v0.2.1</text>
+<path class="fade" style="animation-delay:1.8s" d="M474.1 166H488" stroke="#ee7fac" stroke-width="2" opacity=".3"/>
+<path class="line" pathLength="1" style="animation-delay:1.61s" d="M422.1 58Q430.1 58 430.1 66V158Q430.1 166 438.1 166H474.1" stroke="#ee7fac"/>
+<rect class="up" style="animation-delay:1.67s" x="445.1" y="153.6" width="5.5" height="5.4" rx="1.5" fill="#ee7fac"/>
+<rect class="up" style="animation-delay:1.74s" x="467.6" y="153.6" width="5.5" height="5.4" rx="1.5" fill="#ee7fac"/>
+<circle class="dot" style="animation-delay:1.74s" cx="470.3" cy="166" r="4" fill="#ee7fac"/>
+<text x="502.0" y="165.0" class="a" text-anchor="start">bt-reaper</text>
+<text x="502.0" y="181.0" class="b" text-anchor="start">v0.1.0</text>
+<path class="fade" style="animation-delay:1.8s" d="M474.1 114H488" stroke="#008a17" stroke-width="2" opacity=".3"/>
+<path class="line" pathLength="1" style="animation-delay:1.63s" d="M428.1 58Q436.1 58 436.1 66V106Q436.1 114 444.1 114H474.1" stroke="#008a17"/>
+<rect class="up" style="animation-delay:1.67s" x="445.1" y="101.6" width="5.5" height="5.4" rx="1.5" fill="#008a17"/>
+<rect class="up" style="animation-delay:1.69s" x="452.6" y="96.1" width="5.5" height="10.9" rx="1.5" fill="#008a17"/>
+<rect class="up" style="animation-delay:1.72s" x="460.1" y="96.1" width="5.5" height="10.9" rx="1.5" fill="#008a17"/>
+<rect class="up" style="animation-delay:1.74s" x="467.6" y="101.6" width="5.5" height="5.4" rx="1.5" fill="#008a17"/>
+<circle class="dot" style="animation-delay:1.74s" cx="470.3" cy="114" r="4" fill="#008a17"/>
+<text x="502.0" y="113.0" class="a" text-anchor="start">gh-release-key</text>
+<text x="502.0" y="129.0" class="b" text-anchor="start">v0.1.0</text>
+<circle class="dot" style="animation-delay:0.23s" cx="10.0" cy="58" r="5.5" fill="#1f2328"/>
+<text x="10.0" y="17.0" class="a" text-anchor="start">Responsive Web Design cert</text>
+<text x="10.0" y="35.0" class="b" text-anchor="start">Dec 2024</text>
+<circle class="dot" style="animation-delay:1.78s" cx="482.6" cy="58" r="5.5" fill="#1f2328"/>
+<text x="451.7" y="17.0" class="a" text-anchor="start">Neovim patch merged</text>
+<text x="451.7" y="35.0" class="b" text-anchor="start">Dec 2026</text>
+<g fill="#59636e"><rect x="62" y="426" width="5" height="5" rx="1.5"/><rect x="69" y="420" width="5" height="11" rx="1.5"/><rect x="76" y="423" width="5" height="8" rx="1.5"/><circle cx="372" cy="427" r="4"/></g>
+<text x="88.0" y="431.0" class="b" text-anchor="start">days a week with commits, out of 7</text>
+<text x="383.0" y="431.0" class="b" text-anchor="start">releases</text>
+<g class="spot" tabindex="0"><rect x="62.0" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="275.0" width="209.6" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="293.0" class="t" text-anchor="start">SIA, week of Dec 1, 2025</text>
+<text x="14.0" y="311.0" class="b" text-anchor="start">9 commits in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="69.5" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="275.0" width="209.6" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="293.0" class="t" text-anchor="start">SIA, week of Dec 8, 2025</text>
+<text x="14.0" y="311.0" class="b" text-anchor="start">1 commit in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="77.0" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="239.0" width="343.9" height="84" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="257.0" class="t" text-anchor="start">SIA, week of Dec 15, 2025</text>
+<text x="14.0" y="275.0" class="b" text-anchor="start">8 commits in 1 day</text>
+<text x="14.0" y="293.0" class="b" text-anchor="start">released v0.6.0, v0.6.1, v0.6.2, v0.7.0, </text>
+<text x="14.0" y="311.0" class="b" text-anchor="start">v0.7.1</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="84.5" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="257.0" width="264.9" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="275.0" class="t" text-anchor="start">SIA, week of Dec 22, 2025</text>
+<text x="14.0" y="293.0" class="b" text-anchor="start">23 commits over 5 days</text>
+<text x="14.0" y="311.0" class="b" text-anchor="start">released v0.8.0, v0.8.1, v0.8.2</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="92.0" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="239.0" width="343.9" height="84" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="257.0" class="t" text-anchor="start">SIA, week of Dec 29, 2025</text>
+<text x="14.0" y="275.0" class="b" text-anchor="start">75 commits over 5 days</text>
+<text x="14.0" y="293.0" class="b" text-anchor="start">released v0.8.3, v0.8.4, v0.9.0, v0.9.1, </text>
+<text x="14.0" y="311.0" class="b" text-anchor="start">v1.0.0, v1.1.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="99.5" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="257.0" width="264.9" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="275.0" class="t" text-anchor="start">SIA, week of Jan 5, 2026</text>
+<text x="14.0" y="293.0" class="b" text-anchor="start">20 commits over 6 days</text>
+<text x="14.0" y="311.0" class="b" text-anchor="start">released v2.0.0, v2.1.0, v3.0.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="107.0" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="257.0" width="217.5" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="275.0" class="t" text-anchor="start">SIA, week of Jan 12, 2026</text>
+<text x="14.0" y="293.0" class="b" text-anchor="start">3 commits in 1 day</text>
+<text x="14.0" y="311.0" class="b" text-anchor="start">released v3.1.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="114.4" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="9.4" y="257.0" width="217.5" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="19.4" y="275.0" class="t" text-anchor="start">SIA, week of Jan 19, 2026</text>
+<text x="19.4" y="293.0" class="b" text-anchor="start">4 commits in 1 day</text>
+<text x="19.4" y="311.0" class="b" text-anchor="start">released v3.2.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="121.9" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="16.9" y="257.0" width="217.5" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="26.9" y="275.0" class="t" text-anchor="start">SIA, week of Jan 26, 2026</text>
+<text x="26.9" y="293.0" class="b" text-anchor="start">8 commits in 1 day</text>
+<text x="26.9" y="311.0" class="b" text-anchor="start">released v3.3.0, v3.3.1</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="151.9" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="46.9" y="257.0" width="217.5" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="56.9" y="275.0" class="t" text-anchor="start">SIA, week of Feb 23, 2026</text>
+<text x="56.9" y="293.0" class="b" text-anchor="start">1 commit in 1 day</text>
+<text x="56.9" y="311.0" class="b" text-anchor="start">released v3.3.2</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="174.4" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="69.4" y="257.0" width="217.5" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="79.4" y="275.0" class="t" text-anchor="start">SIA, week of Mar 16, 2026</text>
+<text x="79.4" y="293.0" class="b" text-anchor="start">2 commits in 1 day</text>
+<text x="79.4" y="311.0" class="b" text-anchor="start">released v3.3.3</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="189.4" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="84.4" y="275.0" width="217.5" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="94.4" y="293.0" class="t" text-anchor="start">SIA, week of Mar 30, 2026</text>
+<text x="94.4" y="311.0" class="b" text-anchor="start">1 commit in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="264.3" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="163.2" y="275.0" width="209.6" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="173.2" y="293.0" class="t" text-anchor="start">SIA, week of Jun 8, 2026</text>
+<text x="173.2" y="311.0" class="b" text-anchor="start">3 commits over 3 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="271.8" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="166.8" y="275.0" width="217.5" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="176.8" y="293.0" class="t" text-anchor="start">SIA, week of Jun 15, 2026</text>
+<text x="176.8" y="311.0" class="b" text-anchor="start">8 commits over 2 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="279.3" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="174.3" y="275.0" width="217.5" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="184.3" y="293.0" class="t" text-anchor="start">SIA, week of Jun 22, 2026</text>
+<text x="184.3" y="311.0" class="b" text-anchor="start">21 commits over 7 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="286.8" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="181.8" y="275.0" width="217.5" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="191.8" y="293.0" class="t" text-anchor="start">SIA, week of Jun 29, 2026</text>
+<text x="191.8" y="311.0" class="b" text-anchor="start">7 commits over 3 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="294.3" y="327.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="193.2" y="275.0" width="209.6" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="203.2" y="293.0" class="t" text-anchor="start">SIA, week of Jul 6, 2026</text>
+<text x="203.2" y="311.0" class="b" text-anchor="start">1 commit in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="496.0" y="356.0" width="142.0" height="38.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="371.1" y="268.0" width="264.9" height="84" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="381.1" y="286.0" class="t" text-anchor="start">SIA</text>
+<text x="381.1" y="304.0" class="b" text-anchor="start">195 commits over 41 active days</text>
+<text x="381.1" y="322.0" class="b" text-anchor="start">Dec 5, 2025 to Jul 7, 2026</text>
+<text x="381.1" y="340.0" class="b" text-anchor="start">23 releases, latest v3.3.3</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="92.0" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="187.0" width="343.9" height="84" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="205.0" class="t" text-anchor="start">git-workflow, week of Dec 29, 2025</text>
+<text x="14.0" y="223.0" class="b" text-anchor="start">31 commits over 2 days</text>
+<text x="14.0" y="241.0" class="b" text-anchor="start">released v0.1.0, v0.1.1, v0.1.2, v0.1.3, </text>
+<text x="14.0" y="259.0" class="b" text-anchor="start">v0.2.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="136.9" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="223.0" width="280.7" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="241.0" class="t" text-anchor="start">git-workflow, week of Feb 9, 2026</text>
+<text x="14.0" y="259.0" class="b" text-anchor="start">1 commit in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="144.4" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="205.0" width="288.6" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="223.0" class="t" text-anchor="start">git-workflow, week of Feb 16, 2026</text>
+<text x="14.0" y="241.0" class="b" text-anchor="start">10 commits over 3 days</text>
+<text x="14.0" y="259.0" class="b" text-anchor="start">released v1.0.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="151.9" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="11.4" y="205.0" width="288.6" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="21.4" y="223.0" class="t" text-anchor="start">git-workflow, week of Feb 23, 2026</text>
+<text x="21.4" y="241.0" class="b" text-anchor="start">1 commit in 1 day</text>
+<text x="21.4" y="259.0" class="b" text-anchor="start">released v1.0.1</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="264.3" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="127.7" y="223.0" width="280.7" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="137.7" y="241.0" class="t" text-anchor="start">git-workflow, week of Jun 8, 2026</text>
+<text x="137.7" y="259.0" class="b" text-anchor="start">1 commit in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="376.7" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="216.4" y="205.0" width="328.1" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="226.4" y="223.0" class="t" text-anchor="start">git-workflow, week of Sep 21, 2026</text>
+<text x="226.4" y="241.0" class="b" text-anchor="start">7 commits over 3 days</text>
+<text x="226.4" y="259.0" class="b" text-anchor="start">released v1.2.0, v1.2.1, v1.2.2, v1.3.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="384.2" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="243.6" y="205.0" width="288.6" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="253.6" y="223.0" class="t" text-anchor="start">git-workflow, week of Sep 28, 2026</text>
+<text x="253.6" y="241.0" class="b" text-anchor="start">24 commits over 6 days</text>
+<text x="253.6" y="259.0" class="b" text-anchor="start">released v1.4.0, v1.4.1, v1.4.2</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="391.7" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="255.1" y="205.0" width="280.7" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="265.1" y="223.0" class="t" text-anchor="start">git-workflow, week of Oct 5, 2026</text>
+<text x="265.1" y="241.0" class="b" text-anchor="start">7 commits over 3 days</text>
+<text x="265.1" y="259.0" class="b" text-anchor="start">released v2.0.0, v2.1.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="399.2" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="258.6" y="205.0" width="288.6" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="268.6" y="223.0" class="t" text-anchor="start">git-workflow, week of Oct 12, 2026</text>
+<text x="268.6" y="241.0" class="b" text-anchor="start">3 commits over 2 days</text>
+<text x="268.6" y="259.0" class="b" text-anchor="start">released v3.0.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="406.7" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="266.1" y="223.0" width="288.6" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="276.1" y="241.0" class="t" text-anchor="start">git-workflow, week of Oct 19, 2026</text>
+<text x="276.1" y="259.0" class="b" text-anchor="start">5 commits in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="414.1" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="273.6" y="223.0" width="288.6" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="283.6" y="241.0" class="t" text-anchor="start">git-workflow, week of Oct 26, 2026</text>
+<text x="283.6" y="259.0" class="b" text-anchor="start">2 commits over 2 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="421.6" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="285.0" y="223.0" width="280.7" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="295.0" y="241.0" class="t" text-anchor="start">git-workflow, week of Nov 2, 2026</text>
+<text x="295.0" y="259.0" class="b" text-anchor="start">7 commits over 2 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="429.1" y="275.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="292.5" y="205.0" width="280.7" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="302.5" y="223.0" class="t" text-anchor="start">git-workflow, week of Nov 9, 2026</text>
+<text x="302.5" y="241.0" class="b" text-anchor="start">7 commits over 3 days</text>
+<text x="302.5" y="259.0" class="b" text-anchor="start">released v3.1.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="496.0" y="304.0" width="142.0" height="38.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="371.1" y="216.0" width="264.9" height="84" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="381.1" y="234.0" class="t" text-anchor="start">git-workflow</text>
+<text x="381.1" y="252.0" class="b" text-anchor="start">106 commits over 30 active days</text>
+<text x="381.1" y="270.0" class="b" text-anchor="start">Jan 3, 2026 to Nov 11, 2026</text>
+<text x="381.1" y="288.0" class="b" text-anchor="start">18 releases, latest v3.1.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="264.3" y="223.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="119.8" y="171.0" width="296.5" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="129.8" y="189.0" class="t" text-anchor="start">peeksheet.nvim, week of Jun 8, 2026</text>
+<text x="129.8" y="207.0" class="b" text-anchor="start">2 commits in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="271.8" y="223.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="123.3" y="171.0" width="304.4" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="133.3" y="189.0" class="t" text-anchor="start">peeksheet.nvim, week of Jun 15, 2026</text>
+<text x="133.3" y="207.0" class="b" text-anchor="start">29 commits over 3 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="496.0" y="252.0" width="142.0" height="38.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="386.9" y="164.0" width="249.1" height="84" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="396.9" y="182.0" class="t" text-anchor="start">peeksheet.nvim</text>
+<text x="396.9" y="200.0" class="b" text-anchor="start">31 commits over 4 active days</text>
+<text x="396.9" y="218.0" class="b" text-anchor="start">Jun 14, 2026 to Jun 19, 2026</text>
+<text x="396.9" y="236.0" class="b" text-anchor="start">no releases yet</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="339.2" y="171.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="222.4" y="119.0" width="241.2" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="232.4" y="137.0" class="t" text-anchor="start">wg-vpn, week of Aug 17, 2026</text>
+<text x="232.4" y="155.0" class="b" text-anchor="start">6 commits over 4 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="346.7" y="171.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="229.9" y="119.0" width="241.2" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="239.9" y="137.0" class="t" text-anchor="start">wg-vpn, week of Aug 24, 2026</text>
+<text x="239.9" y="155.0" class="b" text-anchor="start">6 commits over 2 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="354.2" y="171.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="237.4" y="101.0" width="241.2" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="247.4" y="119.0" class="t" text-anchor="start">wg-vpn, week of Aug 31, 2026</text>
+<text x="247.4" y="137.0" class="b" text-anchor="start">21 commits over 5 days</text>
+<text x="247.4" y="155.0" class="b" text-anchor="start">released v0.1.0, v0.1.1</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="361.7" y="171.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="248.8" y="119.0" width="233.3" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="258.8" y="137.0" class="t" text-anchor="start">wg-vpn, week of Sep 7, 2026</text>
+<text x="258.8" y="155.0" class="b" text-anchor="start">6 commits over 5 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="369.2" y="171.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="252.3" y="119.0" width="241.2" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="262.3" y="137.0" class="t" text-anchor="start">wg-vpn, week of Sep 14, 2026</text>
+<text x="262.3" y="155.0" class="b" text-anchor="start">1 commit in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="429.1" y="171.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="316.2" y="101.0" width="233.3" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="326.2" y="119.0" class="t" text-anchor="start">wg-vpn, week of Nov 9, 2026</text>
+<text x="326.2" y="137.0" class="b" text-anchor="start">5 commits over 3 days</text>
+<text x="326.2" y="155.0" class="b" text-anchor="start">released v0.2.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="444.1" y="171.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="327.3" y="101.0" width="241.2" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="337.3" y="119.0" class="t" text-anchor="start">wg-vpn, week of Nov 23, 2026</text>
+<text x="337.3" y="137.0" class="b" text-anchor="start">3 commits in 1 day</text>
+<text x="337.3" y="155.0" class="b" text-anchor="start">released v0.2.1</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="496.0" y="200.0" width="142.0" height="38.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="379.0" y="112.0" width="257.0" height="84" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="389.0" y="130.0" class="t" text-anchor="start">wg-vpn</text>
+<text x="389.0" y="148.0" class="b" text-anchor="start">48 commits over 21 active days</text>
+<text x="389.0" y="166.0" class="b" text-anchor="start">Aug 18, 2026 to Nov 27, 2026</text>
+<text x="389.0" y="184.0" class="b" text-anchor="start">4 releases, latest v0.2.1</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="444.1" y="119.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="315.4" y="67.0" width="264.9" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="325.4" y="85.0" class="t" text-anchor="start">bt-reaper, week of Nov 23, 2026</text>
+<text x="325.4" y="103.0" class="b" text-anchor="start">1 commit in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="466.6" y="119.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="337.9" y="49.0" width="264.9" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="347.9" y="67.0" class="t" text-anchor="start">bt-reaper, week of Dec 14, 2026</text>
+<text x="347.9" y="85.0" class="b" text-anchor="start">2 commits in 1 day</text>
+<text x="347.9" y="103.0" class="b" text-anchor="start">released v0.1.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="496.0" y="148.0" width="142.0" height="38.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="394.8" y="60.0" width="241.2" height="84" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="404.8" y="78.0" class="t" text-anchor="start">bt-reaper</text>
+<text x="404.8" y="96.0" class="b" text-anchor="start">3 commits over 2 active days</text>
+<text x="404.8" y="114.0" class="b" text-anchor="start">Nov 28, 2026 to Dec 16, 2026</text>
+<text x="404.8" y="132.0" class="b" text-anchor="start">1 release, latest v0.1.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="444.1" y="67.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="295.7" y="15.0" width="304.4" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="305.7" y="33.0" class="t" text-anchor="start">gh-release-key, week of Nov 23, 2026</text>
+<text x="305.7" y="51.0" class="b" text-anchor="start">4 commits in 1 day</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="451.6" y="67.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="303.2" y="15.0" width="304.4" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="313.2" y="33.0" class="t" text-anchor="start">gh-release-key, week of Nov 30, 2026</text>
+<text x="313.2" y="51.0" class="b" text-anchor="start">3 commits over 2 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="459.1" y="67.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="314.6" y="15.0" width="296.5" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="324.6" y="33.0" class="t" text-anchor="start">gh-release-key, week of Dec 7, 2026</text>
+<text x="324.6" y="51.0" class="b" text-anchor="start">3 commits over 2 days</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="466.6" y="67.0" width="7.5" height="55.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="318.1" y="126.0" width="304.4" height="66" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="328.1" y="144.0" class="t" text-anchor="start">gh-release-key, week of Dec 14, 2026</text>
+<text x="328.1" y="162.0" class="b" text-anchor="start">3 commits in 1 day</text>
+<text x="328.1" y="180.0" class="b" text-anchor="start">released v0.1.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="496.0" y="96.0" width="142.0" height="38.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="386.9" y="8.0" width="249.1" height="84" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="396.9" y="26.0" class="t" text-anchor="start">gh-release-key</text>
+<text x="396.9" y="44.0" class="b" text-anchor="start">13 commits over 6 active days</text>
+<text x="396.9" y="62.0" class="b" text-anchor="start">Nov 29, 2026 to Dec 15, 2026</text>
+<text x="396.9" y="80.0" class="b" text-anchor="start">1 release, latest v0.1.0</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="1.0" y="49.0" width="18.0" height="18.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="4.0" y="71.0" width="225.4" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="14.0" y="89.0" class="t" text-anchor="start">Responsive Web Design cert</text>
+<text x="14.0" y="107.0" class="b" text-anchor="start">Dec 21, 2024</text>
+</g></g>
+<g class="spot" tabindex="0"><rect x="473.6" y="49.0" width="18.0" height="18.0" rx="3" fill="#1f2328" fill-opacity="0"/><g class="tip" visibility="hidden"><rect x="397.6" y="71.0" width="170.1" height="48" rx="6" fill="#f6f8fa" stroke="#a8b0b9"/>
+<text x="407.6" y="89.0" class="t" text-anchor="start">Neovim patch merged</text>
+<text x="407.6" y="107.0" class="b" text-anchor="start">Dec 29, 2026</text>
+</g></g>
+</svg>
