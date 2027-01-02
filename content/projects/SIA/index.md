@@ -7,7 +7,7 @@ next = "Hardware detection"
 demo_note = "Recorded in SIA's own test mode, where `docker` only prints what it would do."
 +++
 
-Running a model locally is easy. Running it with a decent chat interface, web search that doesn't track you, and HTTPS in front is six services that all need to agree with each other. SIA sets up Ollama, Open WebUI, SearXNG, Valkey and Caddy with Docker Compose, on CPU, NVIDIA or AMD.
+Running a model locally is easy. Running it with a decent chat interface, web search that doesn't track you, and HTTPS in front is six services that all need to agree with each other. SIA sets up Ollama, Open WebUI, SearXNG, Valkey, and Caddy with Docker Compose, on CPU, NVIDIA, or AMD.
 
 ## What it does
 

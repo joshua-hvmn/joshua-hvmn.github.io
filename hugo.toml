@@ -1,6 +1,6 @@
 baseURL = "https://joshua-hvmn.github.io/"
 locale = "en-us"
-title = "Joshua"
+title = "Joshua Haveman"
 disableKinds = ["taxonomy", "term", "RSS"]
 enableRobotsTXT = true
 
